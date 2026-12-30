@@ -1,0 +1,2 @@
+Model,Noise Level,Qubits,PCA Components,Training Samples,Testing Samples,PCA Variance (%),Accuracy,Precision,Recall,F1,FAR
+Standard VQC,0.01,4,4,500,200,54.728641703358214,75.0,70.49180327868852,86.0,77.47747747747748,36.0

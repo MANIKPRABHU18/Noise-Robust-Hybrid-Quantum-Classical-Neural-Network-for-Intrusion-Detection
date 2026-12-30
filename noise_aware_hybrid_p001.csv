@@ -1,0 +1,2 @@
+Model,Noise Level,Qubits,Training Samples,Testing Samples,PCA Variance (%),Accuracy,Precision,Recall,F1,FAR
+Noise-Aware Hybrid VQC,0.01,4,500,200,54.728641703358214,72.0,65.06849315068493,95.0,77.23577235772358,51.0
